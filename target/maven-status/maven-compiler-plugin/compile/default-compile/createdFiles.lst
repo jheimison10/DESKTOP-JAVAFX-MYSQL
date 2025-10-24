@@ -1,0 +1,4 @@
+senac\controllers\EnderecoController.class
+senac\controllers\MainController.class
+senac\Main.class
+senac\services\banco\ConexaoMySQL.class
